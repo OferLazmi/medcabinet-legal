@@ -138,15 +138,15 @@
         <h1>Delete Account - MedCabinet</h1>
         <p>🗑️</p>
         <p>This page explains how to delete your MedCabinet account and all associated data.</p>
-        <p>⚠️ Account deletion is permanent and will erase all your data.</p>
+        <p>⚠️ Account deletion is permanent. Your personal data is erased; the cabinet is erased only if no other device or member is still linked.</p>
         <h2>What will be deleted?</h2>
         <ul>
-            <li>All your cabinet items (medicines and health products)</li>
-            <li>Reminders and expiry dates on the device</li>
-            <li>Barcode matches saved for you (<code>barcode_suggestion</code>)</li>
             <li>Error reports and logs (<code>app_error</code>)</li>
-            <li>Recovery code hashes (<code>recovery_code</code>) and device reconnect links (<code>device_link</code>)</li>
+            <li>Barcode matches saved for you (<code>barcode_suggestion</code>)</li>
+            <li>Device reconnect links (<code>device_link</code>) and restore attempt records</li>
             <li>Your anonymous authentication account on the server</li>
+            <li>Cabinet items and recovery code hashes (<code>recovery_code</code>) — only if no other device or member is still linked to the cabinet; otherwise the cabinet stays for them and is deleted when the last one deletes their account</li>
+            <li>Local data on this phone (including reminders and expiry dates)</li>
         </ul>
         <p>Sign-in is anonymous only — there is no Google, Apple, phone, SMS, or email account to remove.</p>
         <h2>How to delete your account</h2>
@@ -157,7 +157,7 @@
             <li>Scroll down to <strong>"Delete account permanently"</strong></li>
             <li>Confirm the action</li>
         </ol>
-        <p>Your account and data will be deleted immediately and completely.</p>
+        <p>Your personal data is deleted immediately and completely. The cabinet is deleted at the same time only if no other device or member remains linked; otherwise it stays for them.</p>
         <div class="footer">
             <p>MedCabinet · Personal medicine cabinet</p>
             <p style="margin-top: 8px;">

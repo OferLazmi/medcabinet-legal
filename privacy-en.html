@@ -58,7 +58,7 @@
             <li><strong>Access &amp; edit</strong>: View and edit all your data in the app</li>
             <li><strong>Delete account</strong>: Settings → Delete account permanently, or <a href="https://oferlazmi.github.io/medcabinet-legal/delete-account-en.html">request deletion</a>, or email <a href="mailto:oferlzm@gmail.com">oferlzm@gmail.com</a></li>
         </ul>
-        <p>Account deletion permanently removes all of your server data, including: cabinet items, your barcode matches (<code>barcode_suggestion</code>), error reports (<code>app_error</code>), recovery code hashes (<code>recovery_code</code>), device reconnect links (<code>device_link</code>), restore attempt records, and the anonymous auth account.</p>
+        <p>Account deletion immediately removes your personal server data: error reports (<code>app_error</code>), your barcode matches (<code>barcode_suggestion</code>), device reconnect links (<code>device_link</code>), restore attempt records, and the anonymous auth account. The cabinet (items and recovery code hashes — <code>recovery_code</code>) is deleted at the same time only if no other device or active member is still linked; if another device or member remains linked, the cabinet stays for them and is deleted when the last one deletes their account. Data on this phone is cleared.</p>
         <h2>Service Providers</h2>
         <ul>
             <li><strong>Supabase</strong>: Data storage and anonymous authentication</li>
@@ -70,7 +70,7 @@
             <li><strong>Error logs</strong>: Kept for diagnosis; removed when you delete the account</li>
             <li><strong>Analytics</strong>: Retained per Firebase Analytics policy (up to about 26 months)</li>
         </ul>
-        <p>When you delete your account, all of your server data is deleted immediately and completely.</p>
+        <p>When you delete your account, your personal server data is deleted immediately. The cabinet is deleted at the same time only if no other device or member is linked to it; otherwise it stays for them until the last linked device or member deletes their account.</p>
         <h2>Children</h2>
         <p>The app is not intended for children under 13. We do not knowingly collect information from children under that age. Contact <a href="mailto:oferlzm@gmail.com">oferlzm@gmail.com</a> if you believe a child provided us information.</p>
         <h2>Changes to this policy</h2>
